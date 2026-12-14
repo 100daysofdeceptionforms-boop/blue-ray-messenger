@@ -1,0 +1,6 @@
+{
+  "name": "100days-question-board",
+  "private": true,
+  "description": "100일의 거짓말 질문함 - 화면 파일 + 휴대폰 알림 서버(api/push.js). 따로 설치할 것은 없어요.",
+  "engines": { "node": ">=18" }
+}
